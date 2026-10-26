@@ -1,149 +1,77 @@
-import { petPolicy, hourlyPolicy, hoursPolicy, travelPolicy, propertyConditionPolicy } from '../data/policies'
 import './Terms.css'
 
 const sections = [
   {
-    n: '1', title: 'Services',
-    content: `GreenWave Cleaning LLC provides trusted, independent residential cleaning, property turnovers, and small commercial cleaning like offices throughout Columbus and Delaware, Franklin, Marion, and Union counties, Ohio. Services are performed by a dedicated solo cleaner. Deep cleaning, hourly service, and specialty add-ons are also available. Eco-friendly products are offered for residential cleaning.\n\nCommercial service includes standard offices and professional spaces, plus specialty and high-traffic facilities. Contact us for a free on-site assessment. An initial deep clean is mandatory before starting any recurring residential package.`,
+    "n": "1",
+    "title": "Services & Scope of Work",
+    "content": "GreenWave Cleaning LLC (hereinafter referred to as \"the Company,\" \"we,\" or \"us\") provides professional, independent residential cleaning, vacant property turnovers, and commercial cleaning services (such as corporate offices and professional spaces) throughout Columbus and Delaware, Franklin, Marion, and Union counties, Ohio. Services are performed by a dedicated service professional or an authorized company team.\n\n• Cleaning Products & Standards: The Company utilizes high-quality, professional-grade standard cleaning products as our default method to ensure maximum cleaning efficiency and thorough sanitization. Eco-friendly, toxic-free products are available strictly upon request as an optional service upgrade at the time of booking. It is the client’s responsibility to notify us of any chemical sensitivities, allergies, or explicit product preferences prior to service.\n• Residential Packages: An initial deep clean is required before starting recurring maintenance services.\n• Property Turnovers: Flat-rate turnover pricing applies exclusively to completely vacant units delivered in broom-clean condition (cleared of all bulk debris, active trash, and abandoned furniture).\n• Commercial Services: Customized cleaning solutions are tailored to professional environments. On-site assessments are provided to determine custom commercial quotes.\n• Exclusions: For safety and liability reasons, our service providers do not handle biohazards, hazardous waste, bloodborne pathogens, hoarding conditions, heavy post-construction material, detailed grout restoration, mold remediation, pest control, or pet waste (including litter boxes)."
   },
   {
-    n: '2', title: 'Scheduling & Appointments',
-    content: `Clients may schedule services through our website, phone, email, or approved third-party booking systems.\n\nYou agree to provide:\n• Accurate contact information\n• Safe access to the property\n• Necessary instructions for entry or special cleaning needs\n• Functioning water, electricity, heating, and air conditioning\n\nBecause services are performed by a solo professional and travel times vary, arrivals use a 1-to-2-hour window rather than an exact minute.`,
+    "n": "2",
+    "title": "Scheduling, Access & Service Windows",
+    "content": "• Booking Channels: Clients may schedule services through our website, phone, email, or approved third-party booking systems.\n• Arrival Windows: Because travel times vary, our service providers utilize a 1-to-2-hour arrival window rather than a specific minute.\n• Client Provisions & Access: The client agrees to provide accurate contact information, safe access to the property, clear entry instructions (such as a key, lockbox code, or garage keypad), and fully functioning utilities (water, electricity, heating, and air conditioning). Services may be immediately suspended or canceled without a refund if utilities are disconnected or the environment is deemed unsafe.\n• Hours of Operation: Monday–Friday: 8:00 AM–5:00 PM. Saturday: 12:00 PM–6:00 PM. Sunday: Closed. Sunday cleanings and after-hours appointments are subject to operational availability and incur a 15% premium added to the final invoice total.\n• Custom Hourly Bookings: Billed at a rate of $45.00 per hour (8-hour maximum). Clients receive the full duration of active cleaning hours booked. For 8-hour bookings, a mandatory 90-minute break period (two 15-minute breaks and a 1-hour lunch) occurs completely outside active cleaning hours. For custom bookings of 6 hours or more, a 30-to-60-minute break occurs outside active cleaning time.\n• Travel Surcharges: Service is hubbed from Delaware, OH 43015. The first 20 miles from our hub are included at no extra cost. Beyond the initial 20-mile radius, a travel fee of $1.50 per mile applies to the total distance driven. Locations situated 1 hour or more away require custom administrative review and travel surcharges prior to approval."
   },
   {
-    n: '3', title: 'Pricing & Payment',
-    content: `Prices are based on factors including:\n• Property size\n• Service type\n• Condition of the property\n• Frequency of service\n• Additional requested tasks\n\nA 50% deposit is required to reserve all cleaning appointments. Appointments are not confirmed until the required deposit has been received. The remaining balance is due upon completion of service unless otherwise agreed upon in writing.\n\nAll payments are securely processed through Stripe. By scheduling services, you authorize GreenWave Cleaning LLC to charge the payment method you provide for required service deposits, remaining balances, applicable cancellation or no-show fees, and additional charges discussed and approved prior to completing the service, and automatic intensive-detailing charges under the Property Turnover Condition & Rate Adjustments policy.\n\nPayment information is processed and securely stored by Stripe, a trusted third-party payment processor. GreenWave Cleaning LLC does not store or have access to your complete credit or debit card information.\n\nWe do not accept personal checks.\n\nIf a payment is declined or cannot be processed, GreenWave Cleaning LLC reserves the right to postpone or suspend services until payment has been successfully completed. Returned payments or chargebacks may result in suspension of future services.`,
+    "n": "3",
+    "title": "Pricing, Deposits & Payments",
+    "content": "• Rate Structures: Rates are calculated based on property square footage, service type, structural layout, soil levels, and service frequency.\n• Deposit Requirement: A 50% non-refundable service deposit is required to reserve all appointments. Bookings are not confirmed or held on our schedule until the deposit is processed. The remaining balance is due immediately upon completion of service.\n• Payment Processor: All payments are securely processed through Stripe, our trusted third-party payment partner. GreenWave Cleaning LLC does not store or have access to your complete financial credentials. Personal checks are not accepted.\n• Delinquent Accounts: If a payment method is declined, the Company reserves the right to immediately postpone or suspend current and future services until the balance is paid in full. Chargebacks or unresolvable balances will result in termination of service agreements.\n• Turnover Adjustments: Surfaces exhibiting extreme soil buildup—such as severe kitchen grease, heavy hard-water scale neglect, nicotine/smoke film, or heavy animal messes—fall outside standard flat rates. Any required intensive detailing to achieve turnover readiness will be automatically billed at an additional rate of $55.00 per hour."
   },
   {
-    n: '4', title: 'Cancellation, Rescheduling & Deposit Policy',
-    content: `At GreenWave Cleaning LLC, we reserve your appointment time exclusively for you. Last-minute cancellations make it difficult to accommodate other clients, so we appreciate your understanding of the following policies.\n\nService Deposit\n\nA 50% service deposit is required to reserve your appointment. Appointments are not confirmed until the deposit has been received.\n\nCancellations\n\nMore than 48 hours before your scheduled appointment:\n• Your deposit will be refunded in full.\n\nBetween 24 and 48 hours before your scheduled appointment:\n• GreenWave Cleaning LLC will retain 50% of your deposit, and the remaining 50% of your deposit will be refunded.\n\nWithin 24 hours of your scheduled appointment (including same-day cancellations):\n• The entire deposit will be retained by GreenWave Cleaning LLC.\n\nRescheduling\n\nRescheduling requests made within 48 hours of the scheduled appointment are treated as cancellations and are subject to the same policy outlined above.\n\nNo-Show or Inaccessible Property\n\nIf our team arrives for your scheduled appointment and any of the following apply:\n• We are unable to access the property.\n• No one is available to provide entry when required.\n• Utilities are disconnected.\n• The property is not in a condition that allows the scheduled service to be performed.\n• The appointment cannot be completed due to any client-related circumstance.\n\nThe client will be responsible for 100% of the total scheduled service price.\n\nFuture Appointments\n\nGreenWave Cleaning LLC reserves the right to require a new deposit before scheduling future appointments for clients who have repeatedly canceled or rescheduled appointments, incurred a no-show fee, or otherwise failed to comply with our scheduling policies. We also reserve the right to decline future services at our discretion.\n\nOur Commitment\n\nWe understand that emergencies and unexpected situations happen. If circumstances beyond your control arise, please contact us as soon as possible. We will always do our best to work with you whenever reasonable while balancing the needs of our employees and other scheduled clients.\n\nBy scheduling an appointment with GreenWave Cleaning, you acknowledge and agree to this booking and cancellation policy.`,
+    "n": "4",
+    "title": "Cancellation & Rescheduling Policy",
+    "content": "We reserve your slot exclusively for your property. Because last-minute schedule changes impact our operating costs and scheduling availability, we strictly enforce the following rules:\n\n• More than 48 hours notice: Cancellations or rescheduling requests made outside the 48-hour window will receive a full refund of the service deposit.\n• Between 24 and 48 hours notice: If an appointment is canceled or rescheduled within this window, the Company retains 50% of the deposit, and the remaining 50% is refunded.\n• Within 24 hours (or Same-Day): The entire 50% service deposit is forfeited and retained by the Company.\n• No-Show / Inaccessible Property: If our service provider arrives and cannot access the property, entry codes/keys fail, or utilities are inactive, the client is responsible for 100% of the scheduled service price.\n• Policy Abuse: We reserve the right to require full upfront payments or decline future services for accounts showing a history of repeated cancellations, lockouts, or structural compliance issues."
   },
   {
-    n: '5', title: 'Property Turnover Condition & Rate Adjustments',
-    content: `${propertyConditionPolicy}\n\nProperty Preparation\n\nCabinets, drawers, closets, shelving, and appliances must be empty before arrival. Water and electricity must be active, and the property must be accessible at the scheduled time. Packing, furniture moving, junk removal, trash-outs, hauling, and post-construction cleanup are not included. Hazardous conditions remain subject to our safety and service exclusions.`,
+    "n": "5",
+    "title": "Client Presence During Service",
+    "content": "• Unoccupied Preference: While clients are permitted to be home during their scheduled service window, GreenWave Cleaning LLC strongly prefers and encourages an unoccupied environment. This allows our service providers to work efficiently, safely, and without distraction.\n• Workspace Etiquette: If a client or occupant chooses to remain on the property, we kindly ask that they remain in a separate area from the active cleaning. For safety reasons, if a client or guest repeatedly disrupts the cleaning process, blocks pathways, or creates an inefficient working environment, the Company reserves the right to pause service or implement a mandatory unoccupied requirement for all future bookings."
   },
   {
-    n: '6', title: 'Estimated Cleaning Times',
-    content: `At GreenWave Cleaning LLC, every home is unique. The timeframes below are guidelines only and are not guaranteed. The actual length of your appointment depends on several factors, including:\n• Square footage\n• Current condition of the home\n• Level of buildup\n• Number of bedrooms and bathrooms\n• Pet hair and pet-related cleaning\n• Clutter or remaining belongings\n• Specialty surfaces and requested add-on services\n• Accessibility of the property\n\nOur priority is quality — not speed. We take the time necessary to provide the detailed, professional cleaning you expect.\n\nWeekly & Biweekly Maintenance Cleaning\n• Up to 1,000 sq. ft.: 1.5–2 hours\n• 1,001–2,000 sq. ft.: 2–3 hours\n• 2,001–3,000 sq. ft.: 3–4 hours\n• 3,001–4,000 sq. ft.: 4–5 hours\n• Over 4,000 sq. ft.: 5–7 hours\n\nMonthly Maintenance Cleaning\n• Up to 1,000 sq. ft.: 2–3 hours\n• 1,001–2,000 sq. ft.: 3–4 hours\n• 2,001–3,000 sq. ft.: 4–5 hours\n• 3,001–4,000 sq. ft.: 5–6 hours\n• Over 4,000 sq. ft.: 6–8 hours\n\nOne-Time Standard Cleaning\n• Up to 1,000 sq. ft.: 2–3 hours\n• 1,001–2,000 sq. ft.: 3–5 hours\n• 2,001–3,000 sq. ft.: 5–7 hours\n• 3,001–4,000 sq. ft.: 6–8 hours\n• Over 4,000 sq. ft.: Multiple appointments may be required\n\nDeep Cleaning\n• Up to 1,000 sq. ft.: 3–4 hours\n• 1,001–2,000 sq. ft.: 4–6 hours\n• 2,001–3,000 sq. ft.: 6–8 hours\n• 3,001–4,000 sq. ft.: Up to 8 hours\n• Over 4,000 sq. ft.: Multiple appointments may be required\n\nProperty Turnover Cleaning\n• Up to 1,000 sq. ft.: 3–4 hours\n• 1,001–2,000 sq. ft.: 4–6 hours\n• 2,001–3,000 sq. ft.: 6–8 hours\n• 3,001–4,000 sq. ft.: Up to 8 hours\n• Over 4,000 sq. ft.: Multiple appointments may be required\n\nIf, upon arrival, the condition of the property differs significantly from what was disclosed during booking, additional time, pricing adjustments, or multiple appointments may be required. Whenever reasonably possible, we will discuss any changes with you before additional work is performed.`,
+    "n": "6",
+    "title": "Estimated Maintenance Cleaning Guideline Times",
+    "content": "Timeframes are realistic guidelines based on industry averages and standard property conditions; they are not rigid guarantees. Actual duration varies based on clutter, pet hair levels, and structural layout. Cleanings are completed by a single provider or an authorized team to balance quality and scheduling efficiency.\n\n• Weekly & Biweekly Maintenance Cleaning:\n○ Up to 1,200 sq. ft.: ~2 hours\n○ 1,201–2,000 sq. ft.: ~2–3 hours\n○ 2,001–3,000 sq. ft.: ~3–4 hours\n○ 3,001–4,000 sq. ft.: ~4 hours\n○ Over 4,000 sq. ft.: Requires an individual on-site assessment\n• Monthly Maintenance Cleaning:\n○ Up to 1,200 sq. ft.: ~2.5–3.5 hours\n○ 1,201–2,000 sq. ft.: ~3.5–5 hours\n○ 2,001–3,000 sq. ft.: ~5–6.5 hours\n○ 3,001–4,000 sq. ft.: ~6.5–8 hours\n○ Over 4,000 sq. ft.: Individual assessment or split-day scheduling required\n• Deep Cleaning & Property Turnover Packages:\n○ Up to 1,000 sq. ft.: ~4–5.5 hours\n○ 1,001–2,000 sq. ft.: ~5.5–8 hours\n○ 2,001–3,000 sq. ft.: ~8–10 hours (may require split scheduling)\n○ 3,001–4,000 sq. ft.: ~10–12+ hours (may require split scheduling or an extended crew)\n○ Over 4,000 sq. ft.: Multiple sequential appointments are mandatory"
   },
   {
-    n: '7', title: 'Pricing & Scope Changes',
-    content: `GreenWave Cleaning LLC provides estimates based on the information provided at the time of booking. If the actual condition of the property differs significantly from what was disclosed, pricing, service time, or the scope of work may need to be adjusted.\n\nThis may apply if the home has:\n• Excessive buildup\n• Heavy pet hair\n• Clutter or remaining belongings\n• Undisclosed rooms or additional bathrooms\n• Conditions requiring more labor than originally estimated\n\nWhenever reasonably possible, any pricing or scope changes will be discussed and approved before additional work is performed.`,
+    "n": "7",
+    "title": "Client Responsibilities & Environmental Safety",
+    "content": "• Item Preparation: Clients are expected to pick up clutter, clothing, toys, and personal paperwork prior to our arrival. Cabinets, drawers, and shelving must be completely emptied out ahead of property turnover services.\n• Valuables: Clients must secure cash, jewelry, fragile collectibles, heirlooms, and sensitive personal documentation prior to service.\n• Weight Restrictions: For health and safety reasons, our service providers cannot lift, slide, or move furniture, appliances, or items weighing more than 50 pounds. We will clean around heavy items, large furniture, and collapsible pet structures in their current positions unless moved by the client prior to our arrival."
   },
   {
-    n: '8', title: 'Satisfaction Guarantee',
-    content: `Your satisfaction matters to us. If an area included in your agreed-upon cleaning checklist was missed, please notify GreenWave Cleaning LLC within 24 hours of your appointment.\n\nIf the concern falls within the original scope of work, we will gladly return to correct the area at no additional charge.\n\nThis guarantee does not apply to:\n• Permanent stains or damage\n• Hard water buildup\n• Mold or mildew staining\n• Rust or discoloration\n• Areas outside the original scope of work\n• Conditions that cannot be corrected through standard cleaning methods`,
+    "n": "8",
+    "title": "Workplace Safety & Conduct Policies",
+    "content": "• Zero-Tolerance Harassment Policy: We are firmly committed to ensuring a safe, professional, and respectful environment. We enforce a zero-tolerance policy for harassment, intimidation, suggestive remarks, verbal abuse, unwanted physical proximity, or discriminatory language toward our service personnel. Our providers have structural authority to immediately walk off a job site if they feel unsafe or uncomfortable. In such events, the service is terminated without a refund, and future service is permanently declined.\n• Weapons & Safety: We respectfully request that all firearms, tactical gear, and weapons remain securely locked away and completely out of sight while our crew is actively cleaning on the property.\n• Smoking Courtesy Request: GreenWave Cleaning LLC is a flexible, professional business entity and respects the legality of adult recreational choices. We simply ask that clients and occupants refrain from active indoor smoking (including marijuana, commercial tobacco, cigars, or electronic vapes) inside the home while our service personnel are actively cleaning. Smoking outdoors during the service window is completely fine. This step helps protect our high-efficiency commercial filtration equipment from catching heavy residue and preserves a comfortable, breathable air quality for our crew while they are performing physical labor."
   },
   {
-    n: '9', title: 'Cleaning Products & Service Scope',
-    content: `Eco-friendly products are offered for residential cleaning. Products for commercial spaces and property turnovers are selected for the needs of each property. Please note:\n\n• No cleaning product can be guaranteed to be completely allergen-free or chemical-free.\n• Clients should inform us of allergies, sensitivities, pets, or special environmental concerns before service.\n• Certain stains, mold, buildup, or hazardous conditions require specialized remediation services.\n\nWe do not provide cleanup for biohazards, hazardous waste, hoarding conditions, or heavy post-construction hazards. These conditions must be fully cleared before arrival. Detailed grout scrubbing or mold remediation and pet care logistics (including litter boxes or accident messes) are excluded from maintenance cleaning and must be scheduled and billed as extras ahead of time. Heavy lifting and furniture moving are excluded from maintenance; for safety, Chelsea cleans around large items, heavy furniture, and collapsible dog crates/playpens unless they are moved prior to arrival.`,
+    "n": "9",
+    "title": "Mandatory Pet Policy",
+    "content": "To maintain rigorous safety and quality standards, we require strict compliance regarding household pets:\n\n• Pet Fees: A flat fee is added to your service subtotal to cover specialized pet-hair removal passes, intensive baseboard tracking, and advanced HEPA vacuum filtration maintenance. This applies to domestic cats and dogs (enclosed cages, aquariums, and tanks are free).\n○ 1–9 Cats/Dogs: $5.00 per pet, per visit\n○ 10+ Cats/Dogs: Service Unavailable (Exceeds standard residential capacity)\n• Pet Density Cap: The Company reserves the right to decline or suspend service agreements for spaces exhibiting a high animal concentration relative to available square footage (e.g., numerous animals in a small layout), as these require specialist restoration cleaning.\n• Mandatory Containment: For the physical safety of your pets and our cleaning professionals, all domestic pets must be securely crated, locked in a separate uncleaned room, or placed in a dedicated outdoor enclosure for the entire duration of the cleaning appointment. We operate heavy commercial equipment and hot machinery (such as steam sanitizers) that can easily startle animals or cause accidental injury. This policy also prevents pets from accidentally slipping out of open exterior doors.\n• Safety Enforcement: Clients are fully responsible for ensuring their pets are secured before our arrival. GreenWave Cleaning LLC reserves the right to immediately suspend or reschedule service at the client's expense if an animal is left free-roaming and exhibits territorial, anxious, protective, or disruptive behaviors."
   },
   {
-    n: '10', title: 'Client Responsibilities',
-    content: `Services are completed by one solo professional. Clients agree to:\n• Secure valuables and fragile items\n• Provide water, electricity, and functional climate control\n• Ensure safe working conditions\n• Inform us of hazards, damage, or sensitive surfaces\n\nFor safety reasons, Chelsea cannot lift, slide, or move furniture or other items weighing more than 50 pounds. GreenWave Cleaning LLC may immediately stop or refuse any service when an environment is unsafe, unstable, unsanitary, or hazardous to health.`,
+    "n": "10",
+    "title": "Photo Documentation",
+    "content": "To maintain clear operational transparency and protect both parties, our service providers routinely capture interior photos or videos before, during, and after performing service. This documentation is utilized exclusively to verify structural conditions, note pre-existing home damage, verify completed checklists, or flag safety concerns. GreenWave Cleaning LLC will never publish media featuring identifying personal elements or private client information for marketing, social media, or promotional purposes without obtaining independent, explicit written consent from the client."
   },
   {
-    n: '11', title: 'Harassment & Employee Safety Policy',
-    content: `At GreenWave Cleaning LLC, we are committed to maintaining a safe, respectful, and professional working environment for our employees and clients.\n\nWe have a zero-tolerance policy for any form of harassment, intimidation, discrimination, or inappropriate behavior toward our staff. This includes, but is not limited to:\n• Unwanted sexual advances or comments\n• Inappropriate jokes, gestures, or suggestive remarks\n• Requests for personal contact information or dates\n• Unwanted physical contact\n• Verbal abuse, threats, or intimidation\n• Discriminatory or offensive language\n• Any behavior that causes our employees to feel unsafe or uncomfortable\n\nIf any employee experiences inappropriate behavior during a scheduled service, GreenWave Cleaning LLC reserves the right to immediately stop work, leave the property, terminate the appointment without refund, and refuse all future services. When appropriate, incidents may also be reported to the booking platform, property management, or law enforcement.\n\nWe appreciate our clients' professionalism and respect, and we are committed to providing the same in return.`,
+    "n": "11",
+    "title": "Liability Exclusions & Damage Claims",
+    "content": "• Damage Notification Window: Any alleged property damage caused directly by our service personnel must be documented and reported to GreenWave Cleaning LLC in writing within 24 hours of service completion to initiate a formal review.\n• Liability Cap: The maximum aggregate liability of GreenWave Cleaning LLC for any claims, property damage, losses, or contract disputes arising out of the performance of a service shall be strictly capped at and shall not exceed the total amount paid by the client for that specific cleaning appointment.\n• Exclusions from Coverage: The Company is not liable, financially or legally, for:\n○ Pre-existing wear and tear, manufacturing defects, aging grout/caulk, or sun-faded surfaces.\n○ Damage resulting from standard, industry-accepted cleaning practices applied to aged, unstable, or improperly sealed materials (such as loose laminate, fragile wallpaper, or untreated stone).\n○ Unstable or improperly secured light fixtures, mirrors, floating shelving, wall art, or heavy décor.\n○ Structural components or items that are cracked or broken due to improper initial installation."
   },
   {
-    n: '12', title: 'Weapons & Illegal Drugs Policy',
-    content: `At GreenWave Cleaning LLC, the safety of our employees and clients is our highest priority.\n\nFirearms & Weapons\n\nWe respectfully ask that all firearms and other weapons remain securely stored and are not handled while our team is present in the home or business. If an employee reasonably believes a situation presents a safety concern, GreenWave Cleaning LLC reserves the right to immediately discontinue service and leave the property.\n\nIllegal Drugs\n\nGreenWave Cleaning LLC will not perform services in environments involving illegal drug use, illegal drug manufacturing, or any unlawful activity that creates an unsafe working environment for our employees. If illegal activity is observed during a scheduled appointment, we reserve the right to immediately discontinue service and leave the property.`,
+    "n": "12",
+    "title": "Indemnification",
+    "content": "The client agrees to indemnify, defend, and hold harmless GreenWave Cleaning LLC, its owners, operators, service professionals, independent subcontractors, and affiliates from and against any and all claims, financial liabilities, damages, regulatory penalties, or legal expenses (including attorney fees) arising directly from unsafe environmental conditions on the property, undisclosed structural hazards, omissions in client booking disclosures, or third-party injury claims occurring within the service location."
   },
   {
-    n: '13', title: 'Smoking During Service',
-    content: `GreenWave Cleaning LLC is 420-friendly and recognizes that recreational marijuana use is legal in the State of Ohio.\n\nWe simply ask that clients refrain from smoking marijuana, cigarettes, or cigars while we are actively cleaning. This request is not based on judgment — we simply want to maintain a clean and comfortable working environment and prevent strong odors from lingering on our clothing and equipment as we travel between clients' homes.\n\nWe appreciate your understanding and cooperation in helping us provide a safe, respectful, and professional experience for everyone.`,
+    "n": "13",
+    "title": "Governing Law & Dispute Resolution",
+    "content": "These Terms of Service shall be governed by, construed, and enforced in accordance with the laws of the State of Ohio, without giving effect to any principles of conflicts of law. Any legal actions, mediation, or structural disputes arising out of these terms or our services shall be filed and resolved exclusively in the state or federal courts located in Franklin County, Ohio."
   },
   {
-    n: '14', title: 'Pets',
-    content: `At GreenWave Cleaning LLC, we love our furry clients just as much as their owners! The safety and well-being of your pets, as well as our employees, are extremely important to us.\n\nTo ensure a safe and efficient cleaning experience, we ask that all pets be securely contained in a separate room, crate, or enclosed area during your scheduled cleaning appointment whenever possible.\n\nWe utilize professional cleaning equipment, including commercial steam-cleaning machines that reach extremely high temperatures. Keeping pets safely away from active work areas helps prevent accidental injuries, escapes, and unnecessary stress for both your pets and our team.\n\nIf your pet cannot be safely secured, please notify us before your appointment so we can discuss the best solution.\n\nGreenWave Cleaning LLC reserves the right to delay, reschedule, or discontinue service if a pet's behavior creates a safety concern for our employees or prevents us from completing the scheduled service safely.\n\nClients are responsible for informing us of any pets in the home, including those that may be protective, anxious, or have a history of aggressive behavior.`,
-  },
-  {
-    n: '15', title: 'Photography & Documentation Policy',
-    content: `To protect both our clients and GreenWave Cleaning LLC, our team may take photos before, during, or after service.\n\nPhotos may be used to document:\n• The condition of the property\n• Pre-existing damage\n• Completed work\n• Safety concerns\n• Areas outside the agreed-upon scope of service\n\nGreenWave Cleaning LLC will not use photos containing identifying personal information for advertising, social media, or promotional purposes without the client's separate written permission.`,
-  },
-  {
-    n: '16', title: 'Damage & Liability',
-    content: `While we take reasonable care during service, accidents may occasionally occur. Clients must report alleged damage within 24 hours of service.\n\nWe are not liable for:\n• Pre-existing damage\n• Wear and tear\n• Improperly installed fixtures\n• Unstable furniture or décor\n• Damage resulting from ordinary cleaning methods\n\nOur liability shall not exceed the amount paid for the specific service giving rise to the claim.`,
-  },
-  {
-    n: '17', title: 'Intellectual Property',
-    content: `All website content, branding, logos, text, graphics, and service materials are the property of GreenWave Cleaning LLC and may not be copied or used without permission.`,
-  },
-  {
-    n: '18', title: 'Privacy',
-    content: `Any personal information collected is used solely for scheduling, communication, billing, and service-related purposes.\n\nWe do not sell personal information to third parties.`,
-  },
-  {
-    n: '19', title: 'Limitation of Liability',
-    content: `To the fullest extent permitted by law, the Company shall not be liable for indirect, incidental, special, or consequential damages arising from use of our services.\n\nServices are provided "as available" and "as is" without warranties except where required by law.`,
-  },
-  {
-    n: '20', title: 'Indemnification',
-    content: `You agree to indemnify and hold harmless the Company, its employees, contractors, and affiliates from claims, liabilities, damages, or expenses arising from:\n• Unsafe conditions at the property\n• Breach of these Terms\n• Misuse of services\n• Third-party claims related to the service location`,
-  },
-  {
-    n: '21', title: 'Right to Refuse Service',
-    content: `We reserve the right to refuse or discontinue services for reasons including:\n• Unsafe environments\n• Harassment or inappropriate behavior\n• Illegal activity\n• Hazardous conditions\n• Nonpayment`,
-  },
-  {
-    n: '22', title: 'Changes to Terms',
-    content: `We may update these Terms periodically. Updated Terms become effective upon posting or distribution to clients.\n\nContinued use of services constitutes acceptance of revised Terms.`,
-  },
-  {
-    n: '23', title: 'Governing Law',
-    content: `These Terms shall be governed by the laws of the State of Ohio, without regard to conflict of law principles.\n\nAny disputes shall be resolved in the courts located in Franklin County, Ohio.`,
-  },
-]
-
-const soloCleaningTimes = `At GreenWave Cleaning LLC, every home is unique. Because services are performed by a solo cleaner, the timeframes below are realistic guidelines and are not strictly guaranteed. Actual appointment length depends on square footage, soil level, bedrooms and bathrooms, pet hair, clutter, specialty surfaces, and requested add-ons.
-
-Our priority is quality — not speed. We take the time necessary to provide the detailed, professional cleaning you expect.
-
-Weekly & Biweekly Maintenance Cleaning
-• Up to 1,000 sq. ft.: 2–3 hours
-• 1,001–2,000 sq. ft.: 3–4.5 hours
-• 2,001–3,000 sq. ft.: 4.5–6 hours
-• 3,001–4,000 sq. ft.: 6–7.5 hours
-• Over 4,000 sq. ft.: 7.5+ hours and may require multiple days
-
-Monthly Maintenance Cleaning
-• Up to 1,000 sq. ft.: 2.5–3.5 hours
-• 1,001–2,000 sq. ft.: 3.5–5 hours
-• 2,001–3,000 sq. ft.: 5–6.5 hours
-• 3,001–4,000 sq. ft.: 6.5–8 hours
-• Over 4,000 sq. ft.: Individual assessment or split scheduling required
-
-Deep Cleaning & Property Turnover Cleaning
-• Up to 1,000 sq. ft.: 4–5.5 hours
-• 1,001–2,000 sq. ft.: 5.5–8 hours
-• 2,001–3,000 sq. ft.: 8–10 hours and requires two consecutive days
-• 3,001–4,000 sq. ft.: 10–12+ hours and requires two consecutive days
-• Over 4,000 sq. ft.: Multiple sequential appointments are required
-
-If the property differs significantly from what was disclosed or evaluated, additional time, pricing adjustments, or multiple appointments may be required. Whenever reasonably possible, changes will be discussed before additional work is performed.`
-
-const currentSections = sections.map((section) => {
-  if (section.n === '14') section = { ...section, content: `${petPolicy}\n\n${section.content}` }
-  if (section.n === '2') section = { ...section, content: `${section.content}\n\n${hoursPolicy}\n\n${hourlyPolicy}\n\n${travelPolicy}` }
-  if (section.n === '6') return { ...section, content: soloCleaningTimes }
-
-  return {
-    ...section,
-    title: section.title.replace('Employee Safety', 'Solo Cleaner Safety'),
-    content: section.content
-      .replace('throughout Delaware and Columbus, Ohio', 'throughout Columbus and Delaware, Franklin, Marion, and Union counties, Ohio')
-      .replaceAll('our team', 'Chelsea')
-      .replaceAll('our staff', 'Chelsea')
-      .replaceAll('our employees', 'Chelsea')
-      .replaceAll('any employee', 'Chelsea')
-      .replaceAll('an employee', 'Chelsea')
-      .replaceAll('its employees, contractors, and affiliates', 'Chelsea and authorized contractors and affiliates')
-      .replaceAll('Chelsea are', 'Chelsea is')
-      .replaceAll('Chelsea experience', 'Chelsea experiences')
-      .replaceAll('Chelsea feel', 'Chelsea feels'),
+    "n": "14",
+    "title": "Changes to Terms",
+    "content": "We reserve the right to revise, update, or expand these Terms of Service at any time. Revised versions become effective immediately upon being posted on our official website or distributed digitally to clients. Continued booking and acceptance of scheduled cleaning services constitute full, binding acceptance of the most current terms."
   }
-})
+]
 
 export default function Terms() {
   return (
@@ -154,7 +82,6 @@ export default function Terms() {
         <div className="terms-inner">
           <p className="terms-company">GreenWave Cleaning LLC</p>
           <h1 className="terms-title">Terms of Service</h1>
-          <p className="terms-date">Effective Date: August 26, 2026</p>
           <p className="terms-intro">
             Welcome to GreenWave Cleaning. These Terms of Service govern your use of our cleaning services, website, scheduling platform, and communications. By booking or using our services, you agree to these Terms.
           </p>
@@ -165,14 +92,14 @@ export default function Terms() {
       <section className="terms-body">
         <div className="terms-inner">
           <div className="terms-sections">
-            {currentSections.map(s => (
+            {sections.map(s => (
               <div key={s.n} className="terms-section">
                 <h2 className="terms-section-title">
                   <span className="terms-num">{s.n}.</span> {s.title}
                 </h2>
                 <div className="terms-section-body">
                   {s.content.split('\n').map((line, i) => (
-                    line.startsWith('•')
+                    line.startsWith('•') || line.startsWith('○')
                       ? <p key={i} className="terms-bullet">{line}</p>
                       : line.trim() === ''
                         ? <div key={i} className="terms-spacer" />
@@ -185,10 +112,10 @@ export default function Terms() {
 
           {/* Contact */}
           <div className="terms-contact">
-            <h2 className="terms-section-title"><span className="terms-num">24.</span> Contact Information</h2>
+            <h2 className="terms-section-title"><span className="terms-num">15.</span> Business Information</h2>
             <div className="terms-contact-grid">
               <div className="terms-contact-item">
-                <span className="tci-label">Company</span>
+                <span className="tci-label">Entity Name</span>
                 <span>GreenWave Cleaning LLC</span>
               </div>
               <div className="terms-contact-item">
