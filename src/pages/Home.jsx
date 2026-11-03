@@ -39,6 +39,30 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="holiday-special" aria-labelledby="holiday-title">
+        <div className="section-inner holiday-inner">
+          <div className="holiday-copy">
+            <span className="section-label">Holiday Booking Special</span>
+            <h2 id="holiday-title" className="section-title">A fresh home for the holidays.<br />Save up to $50.</h2>
+            <p>Spend more time enjoying the season and let me handle the cleaning. Available for residential cleanings scheduled and completed November 1, 2026 – February 1, 2027.</p>
+            <Link to="/book" className="btn-primary">Get Your Holiday Quote →</Link>
+          </div>
+          <div className="holiday-details">
+            <div className="holiday-offers">
+              <div className="holiday-offer">
+                <strong>$25 off</strong>
+                <p>Any cleaning service booking of <b>$200 or more</b>.</p>
+              </div>
+              <div className="holiday-offer">
+                <strong>$50 off</strong>
+                <p>Any premier deep clean or larger booking of <b>$300 or more</b>.</p>
+              </div>
+            </div>
+            <p className="holiday-terms">Residential bookings only. Minimum service totals must meet the offer requirements before the discount is applied. Properties are billed at $55 per hour. Homes must be free of uncontained clutter before arrival.</p>
+          </div>
+        </div>
+      </section>
+
       {/* ── About ── */}
       <section className="home-about">
         <div className="section-inner">
