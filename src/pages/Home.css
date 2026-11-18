@@ -182,78 +182,7 @@
   .holiday-offers { grid-template-columns: 1fr; }
 }
 
-/* ── About ────────────────────────────────────────── */
-.home-about {
-  background: var(--navy);
-  padding: 6rem 3rem;
-}
-
-.home-about .section-label { color: rgba(255,255,255,0.7); }
-.home-about .section-title { color: var(--white); }
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2.5rem;
-  margin-top: 2.75rem;
-}
-
-.about-text {
-  color: rgba(255,255,255,0.88);
-  font-size: 1.05rem;
-  line-height: 1.9;
-  font-family: 'Nunito', sans-serif;
-}
-
-.about-profile {
-  display: grid;
-  grid-template-columns: minmax(230px, 290px) minmax(0, 1fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: center;
-  max-width: 1050px;
-}
-
-.about-photo {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 22px;
-  border: 4px solid rgba(255,255,255,0.2);
-  box-shadow: 0 18px 45px rgba(0,0,0,0.2);
-}
-
-.about-text p + p { margin-top: 1rem; }
-.about-text em { font-style: normal; font-weight: 800; color: var(--white); }
-
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.2rem;
-  width: 100%;
-}
-
-.feature-card {
-  background: var(--white);
-  border-radius: 16px;
-  padding: 1.5rem 1rem;
-  text-align: center;
-  transition: transform 0.25s;
-}
-
-.feature-card:hover { transform: translateY(-4px); }
-
-.feat-ico { font-size: 2.2rem; display: block; margin-bottom: 0.6rem; }
-
-.feat-ico-img { width: 36px; height: 36px; object-fit: contain; display: block; margin: 0 auto 0.6rem; transform: scale(1.8); transform-origin: center center; }
-
 .btn-leaf-img { width: 20px; height: 20px; object-fit: contain; display: inline-block; vertical-align: middle; margin-left: 0.3rem; transform: scale(1.8); transform-origin: center center; }
-
-.feature-card h3 {
-  font-family: 'Nunito', sans-serif;
-  color: var(--navy);
-  font-size: 0.92rem;
-  font-weight: 800;
-}
 
 /* ── Services preview ─────────────────────────────── */
 .home-services-preview {
@@ -338,10 +267,6 @@
   .art-circle { width: 240px; height: 240px; }
   .hero-logo-img { width: 190px; }
 
-  .home-about { padding: 4rem 1.5rem; }
-  .about-grid { gap: 2rem; }
-  .about-profile { grid-template-columns: minmax(180px, 240px) 1fr; gap: 2rem; align-items: start; }
-  .feature-grid { grid-template-columns: 1fr 1fr; }
 
   .home-services-preview { padding: 3.5rem 1.5rem; }
   .home-cta { padding: 3.5rem 1.5rem; }
@@ -353,12 +278,6 @@
   .hero-title { font-size: clamp(2.3rem, 11vw, 3.4rem); }
   .hero-tagline { font-size: 1rem; }
 
-  .home-about { padding: 3rem 1.2rem; }
-  .about-grid { gap: 1.5rem; }
-  .about-profile { grid-template-columns: 1fr; }
-  .about-photo { max-width: 280px; margin: 0 auto; }
-  .feature-grid { grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-  .feature-card { padding: 1.2rem 0.8rem; }
 
   .home-services-preview { padding: 3rem 1.2rem; }
   .preview-cards { gap: 0.5rem; }

@@ -51,19 +51,19 @@ const faqs = [
     a: 'Eco-friendly products are available for residential cleaning. Products for commercial spaces and property turnovers are selected for the needs of each property.',
   },
   {
-    q: 'Do I need to be home during the cleaning?',
+    q: 'Do clients need to be home during the cleaning?',
     a: 'Not at all! Many clients provide access and go about their day. We just need a way to get in and out safely.',
   },
   {
     q: 'What services do you offer?',
-    a: 'As a dedicated solo cleaner, Chelsea provides residential cleaning, property turnovers, and small commercial cleaning like offices, plus deep and hourly cleaning. Maintenance add-ons, including detailed grout scrubbing or mold remediation and pet care logistics, must be scheduled and billed separately ahead of time. Hoarding and biohazard cleanup are not offered.',
+    a: 'We provide residential cleaning, property turnovers, and small commercial cleaning like offices, plus deep and hourly cleaning. Our Mother’s Helper Service provides practical in-home support at $75 per hour. Maintenance add-ons, including detailed grout scrubbing or mold remediation and pet care logistics, must be scheduled and billed separately ahead of time. Hoarding and biohazard cleanup are not offered.',
   },
   {
     q: 'What are your hours and after-hours rates?',
     a: hoursPolicy,
   },
   {
-    q: 'How long will my cleaning take?',
+    q: 'How long does a cleaning take?',
     a: 'Cleaning times vary by service type, home size, and soil level. Hourly appointments can be booked for up to 8 hours. Deep cleans and property turnovers may take a full day or multiple days. Our priority is quality, not speed; your free in-person quote will establish a realistic plan.',
   },
   {
@@ -72,11 +72,11 @@ const faqs = [
   },
   {
     q: 'What payment methods do you accept?',
-    a: 'All payments are securely processed through Stripe. We do not accept personal checks.',
+    a: 'Booking deposits are processed through Stripe. We accept Stripe or Venmo for the remaining balance. We do not accept personal checks.',
   },
   {
     q: 'Do you require a deposit, and what is your cancellation policy?',
-    a: 'A 50% deposit is required to reserve every appointment, processed securely through Stripe. Cancellations more than 48 hours before your appointment receive a full deposit refund. Cancellations between 24 and 48 hours before your appointment result in 50% of your deposit being retained. Cancellations within 24 hours — including same-day — result in the entire deposit being retained. If Chelsea arrives and is unable to access the property or the appointment cannot be completed due to a client-related circumstance, you are responsible for 100% of the total scheduled service price. Rescheduling requests made within 48 hours of your appointment are treated as cancellations. See our Terms of Service for full details.',
+    a: 'A 50% deposit is required to reserve every appointment, processed securely through Stripe. Cancellations more than 48 hours before your appointment receive a full deposit refund. Cancellations between 24 and 48 hours before your appointment result in 50% of your deposit being retained. Cancellations within 24 hours — including same-day — result in the entire deposit being retained. If our team arrives and is unable to access the property or the appointment cannot be completed due to a client-related circumstance, you are responsible for 100% of the total scheduled service price. Rescheduling requests made within 48 hours of your appointment are treated as cancellations. See our Terms of Service for full details.',
   },
 ]
 
@@ -103,7 +103,7 @@ export default function BookNow() {
           <ScrollReveal delay={0}><span className="section-label" style={{ color: 'rgba(255,255,255,0.75)' }}>Let&apos;s Get Started</span></ScrollReveal>
           <ScrollReveal delay={100}><h1 className="book-header-title">Book Your Cleaning</h1></ScrollReveal>
           <ScrollReveal delay={200}><p className="book-header-sub">
-            Ready for a spotless space? Reach out and Chelsea will get back to you fast.
+            Ready for a spotless space? Reach out and we’ll get back to you soon.
           </p></ScrollReveal>
         </div>
       </section>
@@ -125,7 +125,7 @@ export default function BookNow() {
         <div className="book-inner">
           <ScrollReveal>
             <span className="section-label">Prefer to Talk?</span>
-            <h2 className="book-section-title">Reach out to Chelsea</h2>
+            <h2 className="book-section-title">Reach out to us</h2>
             <p className="book-section-sub">Call, text, or email — whatever works best for you</p>
           </ScrollReveal>
 

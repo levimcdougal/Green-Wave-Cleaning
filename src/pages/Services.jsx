@@ -30,22 +30,24 @@ const pricingCategories = [
       { img: apartImg, name: 'Bi-Monthly Clean', amount: '$0.18', unit: 'per sq. ft.', feats: ['Service every two months', 'Detailed recurring upkeep', 'Eco-friendly products'], featured: false },
       { img: apartImg, name: 'Quarterly Clean', amount: '$0.20', unit: 'per sq. ft.', feats: ['Service every three months', 'Detailed recurring upkeep', 'Eco-friendly products'], featured: false },
       { img: officeImg, name: 'Deep Clean / First-Time Service', amount: '$0.25–$0.50', unit: 'per sq. ft.', feats: ['Rate depends on initial condition and soil level', 'Free in-person quote required', 'May require multiple days', 'Nicotine remediation: from $0.55/sq. ft.'], featured: true, badge: 'Quote Required' },
-      { img: boxImg, name: 'Hourly Cleaning', amount: '$45', unit: 'per hour', feats: ['Book up to 8 hours', 'Give Chelsea your checklist', 'Tasks completed within booked time', 'Tailored to your needs'], featured: false },
+      { img: boxImg, name: 'Hourly Cleaning', amount: '$45', unit: 'per hour', feats: ['Book up to 8 hours', 'Share your checklist with us', 'Tasks completed within booked time', 'Tailored to your needs'], featured: false },
+      { img: houseImg, name: 'Mother’s Helper Service', amount: '$75', unit: 'per hour', feats: ['Practical in-home support for residential households'], featured: false },
     ],
   },
 ]
 
+const turnoverCategory = {
+  label: 'Vacant Turnover Rates',
+  note: 'Streamlined flat-rate pricing for property managers, landlords, and investors. Base turnover order minimum: $165 per single property. Vacant units must be broom-clean; see the condition policy below.',
+  items: [
+    { img: apartImg, name: '1 Bed / 1 Bath', amount: '$165', unit: 'base turn rate', feats: ['Vacant, broom-clean units'], featured: false },
+    { img: apartImg, name: '2 Bed / 1–2 Bath', amount: '$215', unit: 'base turn rate', feats: ['Vacant, broom-clean units'], featured: false },
+    { img: apartImg, name: '3 Bed / 2–2.5 Bath', amount: '$265', unit: 'base turn rate', feats: ['Vacant, broom-clean units'], featured: false },
+    { img: apartImg, name: '4+ Bed / Large Units', amount: 'Custom', unit: 'on-site quote', feats: ['Assessed for your property'], featured: false },
+  ],
+}
+
 const commercialCategories = [
-  {
-    label: 'Real Estate & Property Turnover Cleans',
-    note: 'Streamlined flat-rate pricing for property managers, landlords, and investors. Base turnover order minimum: $165 per single property. Vacant units must be broom-clean; see the condition policy below.',
-    items: [
-      { img: apartImg, name: '1 Bed / 1 Bath', amount: '$165', unit: 'base turn rate', feats: ['Vacant, broom-clean units'], featured: false },
-      { img: apartImg, name: '2 Bed / 1–2 Bath', amount: '$215', unit: 'base turn rate', feats: ['Vacant, broom-clean units'], featured: false },
-      { img: apartImg, name: '3 Bed / 2–2.5 Bath', amount: '$265', unit: 'base turn rate', feats: ['Vacant, broom-clean units'], featured: false },
-      { img: apartImg, name: '4+ Bed / Large Units', amount: 'Custom', unit: 'on-site quote', feats: ['Assessed for your property'], featured: false },
-    ],
-  },
   ...[
     ['Standard Office & Professional Spaces', ['$0.20–$0.35', '$0.08', '$0.11', '$0.15'], 'For corporate offices, retail spaces, real estate firms, banks, logistics facilities, and low-traffic professional environments. A $125 minimum visit fee applies to smaller properties.'],
     ['Specialty & High-Traffic Facilities', ['$0.30–$0.45', '$0.12', '$0.15', '$0.20'], 'Customized sanitation and cross-contamination protocols for salons, medical clinics, dental practices, daycares, and fitness centers. A $150 minimum visit fee applies to smaller properties.'],
@@ -98,8 +100,8 @@ const addOnGroups = [
 const serviceMenu = [
   {
     name: 'Recurring Maintenance Cleaning Service Guide',
-    note: 'To keep your home consistently fresh and beautifully maintained, my Standard Maintenance Cleaning covers the essential, high-touch areas of your living space. As a solo cleaner, I manage my time carefully to ensure every home gets the highest quality care. To keep recurring rates affordable and stay on schedule, tasks that require specialized attention, heavy lifting, or extended time are categorized as Add-On Services.',
-    clutter: 'To ensure I can clean effectively and stay on schedule, I ask that surfaces are reasonably cleared before my arrival. If an area or surface is overly cluttered, I will clean around it to protect your belongings and respect my booking timeframe.',
+    note: 'To keep your home consistently fresh and beautifully maintained, our Standard Maintenance Cleaning covers the essential, high-touch areas of your living space. To keep recurring rates affordable and stay on schedule, tasks that require specialized attention, heavy lifting, or extended time are categorized as Add-On Services.',
+    clutter: 'To ensure we can clean effectively and stay on schedule, we ask that surfaces are reasonably cleared before our arrival. If an area or surface is overly cluttered, we will clean around it to protect your belongings and respect the scheduled booking time.',
     groups: [
       { label: 'Kitchen & Dining — Included', items: ['Wipe and sanitize countertops and backsplashes', 'Clean major appliance exteriors: stovetop, fridge, oven, and dishwasher', 'Wipe small countertop appliances within easy reach', 'Clean microwave interior', 'Wipe cabinet and drawer exteriors', 'Empty kitchen trash and replace liner', 'Vacuum and mop floors'] },
       { label: 'Kitchen & Dining — Add-Ons (Extra Fee)', items: ['Wash, dry, or put away dishes', 'Detailed refrigerator or oven interior cleaning', 'Wipe or dust window blinds', 'Wash interior window glass'] },
@@ -111,7 +113,7 @@ const serviceMenu = [
     highlight: {
       label: 'Strictly Excluded from Maintenance Cleans (Add-On Only)',
       note: 'The following tasks significantly change the time required for a job and must be scheduled and billed as extras ahead of time:',
-      items: ['Decluttering and organizing papers, toys, clothing, or countertop clutter require advance scheduling and extra billing.', 'Pet Care Logistics: Letting pets outside, walking dogs, or cleaning litter boxes/accident messes must be scheduled and billed as extras ahead of time.', 'Heavy Lifting & Furniture Moving: Moving large items, heavy furniture, or collapsible dog crates/playpens to vacuum underneath is excluded from maintenance. For safety, I only clean around these items unless they are moved prior to my arrival.', 'Individual blinds, window tracks, and extensive baseboard scrubbing must be scheduled and billed as extras ahead of time.'],
+      items: ['Decluttering and organizing papers, toys, clothing, or countertop clutter require advance scheduling and extra billing.', 'Pet Care Logistics: Letting pets outside, walking dogs, or cleaning litter boxes/accident messes must be scheduled and billed as extras ahead of time.', 'Heavy Lifting & Furniture Moving: Moving large items, heavy furniture, or collapsible dog crates/playpens to vacuum underneath is excluded from maintenance. For safety, we only clean around these items unless they are moved prior to our arrival.', 'Individual blinds, window tracks, and extensive baseboard scrubbing must be scheduled and billed as extras ahead of time.'],
     },
   },
   {
@@ -138,7 +140,7 @@ function ServiceMenuItem({ item }) {
         <div className="menu-body">
           {item.note && <p className="menu-note">{item.note}</p>}
 
-          {item.clutter && <p className="menu-note"><strong>My Clutter Policy: </strong>{item.clutter}</p>}
+          {item.clutter && <p className="menu-note"><strong>Clutter Policy: </strong>{item.clutter}</p>}
 
           {item.groups && (
             <div className="menu-groups">
@@ -191,26 +193,6 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="svc-pricing commercial-focus" aria-labelledby="commercial-heading">
-        <div className="section-inner">
-          <span className="section-label">Commercial &amp; Property Services</span>
-          <h2 id="commercial-heading" className="section-title">Commercial &amp; Turnover Cleanings</h2>
-          <p className="section-sub">Personal care for property managers and small commercial spaces across Columbus and Delaware, Franklin, Marion, and Union counties.</p>
-          {commercialCategories.map(cat => <PricingCategory key={cat.label} category={cat} />)}
-          <div className="condition-policy">
-            <h3 className="price-cat-label">Property Condition &amp; Rate Adjustments</h3>
-            <p className="menu-note">{propertyConditionPolicy}</p>
-          </div>
-          <div className="price-note">
-            <h3>Corporate Trust &amp; Service Policies</h3>
-            <p>Fully licensed and insured, with active EIN credentials. A Certificate of Insurance (COI) and W-9 are available for vendor onboarding.</p>
-            <p>Cleaning can be scheduled outside your operating hours to minimize interruptions to staff, tenants, and clients. {hoursPolicy}</p>
-            <p>{travelPolicy}</p>
-          </div>
-          <Link to="/book" className="btn-primary commercial-cta">Book Your On-Site Assessment</Link>
-        </div>
-      </section>
-
       {/* ── Services ── */}
       <section className="svc-section">
         <div className="section-inner">
@@ -239,9 +221,31 @@ export default function Services() {
         <div className="section-inner">
           <ScrollReveal><span className="section-label">Transparent Pricing</span>
           <h2 className="section-title">Simple, honest rates</h2>
-          <p className="section-sub">Residential maintenance and deep-clean rates, plus flexible hourly service</p></ScrollReveal>
+          <p className="section-sub">Rates for residential cleaning and vacant property turnovers</p></ScrollReveal>
 
           {pricingCategories.map(cat => <PricingCategory key={cat.label} category={cat} />)}
+
+          <PricingCategory category={turnoverCategory} />
+          <div className="condition-policy">
+            <h3 className="price-cat-label">Property Condition &amp; Rate Adjustments</h3>
+            <p className="menu-note">{propertyConditionPolicy}</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="svc-pricing commercial-focus" aria-labelledby="commercial-heading">
+        <div className="section-inner">
+          <span className="section-label">Commercial Services</span>
+          <h2 id="commercial-heading" className="section-title">Commercial Cleaning Rates</h2>
+          <p className="section-sub">Personal care for small commercial spaces across Columbus and Delaware, Franklin, Marion, and Union counties.</p>
+          {commercialCategories.map(cat => <PricingCategory key={cat.label} category={cat} />)}
+          <div className="price-note">
+            <h3>Corporate Trust &amp; Service Policies</h3>
+            <p>Fully licensed and insured, with active EIN credentials. A Certificate of Insurance (COI) and W-9 are available for vendor onboarding.</p>
+            <p>Cleaning can be scheduled outside your operating hours to minimize interruptions to staff, tenants, and clients. {hoursPolicy}</p>
+            <p>{travelPolicy}</p>
+          </div>
+          <Link to="/book" className="btn-primary commercial-cta">Book Your On-Site Assessment</Link>
         </div>
       </section>
 
