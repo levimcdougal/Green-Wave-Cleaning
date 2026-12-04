@@ -237,24 +237,6 @@
   line-height: 1.6;
 }
 
-.price-amount {
-  font-family: 'Poppins', sans-serif;
-  font-size: 2.4rem;
-  font-weight: 800;
-  color: var(--green);
-  line-height: 1;
-}
-
-.price-card.featured .price-amount { color: var(--white); }
-
-.price-unit {
-  font-size: 0.8rem;
-  color: var(--text-mid);
-  margin: 0.35rem 0 1.5rem;
-}
-
-.price-card.featured .price-unit { color: rgba(255,255,255,0.6); }
-
 .price-feats {
   list-style: none;
   text-align: left;

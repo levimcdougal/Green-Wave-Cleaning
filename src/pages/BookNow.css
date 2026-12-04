@@ -122,6 +122,7 @@
 
 /* ── Section 1: Contact ───────────────────────────── */
 .book-contact-section {
+  scroll-margin-top: 72px;
   background: var(--white);
 }
 

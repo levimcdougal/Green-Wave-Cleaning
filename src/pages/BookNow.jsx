@@ -39,12 +39,12 @@ const steps = [
 ]
 
 const faqs = [
-  { q: 'What condition is required for flat-rate property turnovers?', a: propertyConditionPolicy },
+  { q: 'What condition is required for property turnovers?', a: propertyConditionPolicy },
   { q: 'What is your pet policy?', a: petPolicy },
   { q: 'How do hourly bookings and breaks work?', a: hourlyPolicy },
   {
-    q: 'How is pricing calculated?',
-    a: 'Hourly cleaning is $45 per hour for up to 8 hours. Weekly maintenance is $0.07 per sq. ft.; bi-weekly is $0.10; monthly / standard cleaning is $0.13 per sq. ft. every 3 weeks or $0.15 per sq. ft. every 4 weeks. Deep cleaning / first-time service is $0.25–$0.50 per sq. ft., depending on initial condition and soil level, and is mandatory before starting any recurring residential package. Nicotine remediation starts at $0.55 per sq. ft. Property turnovers start at $165 for 1 bed / 1 bath, $215 for 2 bed / 1–2 bath, and $265 for 3 bed / 2–2.5 bath; larger units require a custom on-site quote. Commercial and deep cleaning assessments are available free in person. Pet fees and applicable travel or after-hours charges are additional.',
+    q: 'How do I get a quote?',
+    a: 'Call, text, or email us with your property size, condition, and the type of cleaning you need. For commercial cleaning, property turnovers, and deep cleaning, you can schedule an in-person assessment through the calendar above. An initial deep clean is required before recurring residential service.',
   },
   {
     q: 'What products do you use?',
@@ -56,15 +56,15 @@ const faqs = [
   },
   {
     q: 'What services do you offer?',
-    a: 'We provide residential cleaning, property turnovers, and small commercial cleaning like offices, plus deep and hourly cleaning. Our Mother’s Helper Service provides practical in-home support at $75 per hour. Maintenance add-ons, including detailed grout scrubbing or mold remediation and pet care logistics, must be scheduled and billed separately ahead of time. Hoarding and biohazard cleanup are not offered.',
+    a: 'We provide residential cleaning, property turnovers, and small commercial cleaning like offices, plus deep and hourly cleaning. Our Mother’s Helper Service provides practical in-home support. Maintenance add-ons, including detailed grout scrubbing or mold remediation and pet care logistics, must be scheduled and billed separately ahead of time. Hoarding and biohazard cleanup are not offered.',
   },
   {
-    q: 'What are your hours and after-hours rates?',
+    q: 'What are your hours and after-hours availability?',
     a: hoursPolicy,
   },
   {
     q: 'How long does a cleaning take?',
-    a: 'Cleaning times vary by service type, home size, and soil level. Hourly appointments can be booked for up to 8 hours. Deep cleans and property turnovers may take a full day or multiple days. Our priority is quality, not speed; your free in-person quote will establish a realistic plan.',
+    a: 'Cleaning times vary by service type, home size, and soil level. Hourly appointments can be booked for up to 8 hours. Deep cleans and property turnovers may take a full day or multiple days. Our priority is quality, not speed; your in-person quote will establish a realistic plan.',
   },
   {
     q: 'What areas do you serve?',
@@ -114,19 +114,18 @@ export default function BookNow() {
           <ScrollReveal>
             <span className="section-label">Pick a Time</span>
             <h2 className="book-section-title">Book a Cleaning</h2>
-            <p className="book-section-sub">Book hourly service directly, or choose a free in-person quote for commercial spaces, property turnovers, and deep cleans.</p>
+            <p className="book-section-sub">Book hourly service directly, or choose a in-person quote for commercial spaces, property turnovers, and deep cleans.</p>
           </ScrollReveal>
           <CalEmbed />
         </div>
       </section>
 
       {/* ── Section 1: Contact ── */}
-      <section className="book-section book-contact-section">
+      <section className="book-section book-contact-section" id="request-a-quote">
         <div className="book-inner">
           <ScrollReveal>
-            <span className="section-label">Prefer to Talk?</span>
-            <h2 className="book-section-title">Reach out to us</h2>
-            <p className="book-section-sub">Call, text, or email — whatever works best for you</p>
+            <h2 className="book-section-title">Request a Quote</h2>
+            <p className="book-section-sub">Call, text, or email us with your property size and the type of cleaning you need.</p>
           </ScrollReveal>
 
           <div className="contact-cards">

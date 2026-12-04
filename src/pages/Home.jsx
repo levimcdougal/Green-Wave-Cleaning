@@ -34,30 +34,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="holiday-special" aria-labelledby="holiday-title">
-        <div className="section-inner holiday-inner">
-          <div className="holiday-copy">
-            <span className="section-label">Holiday Booking Special</span>
-            <h2 id="holiday-title" className="section-title">A fresh home for the holidays.<br />Save up to $50.</h2>
-            <p>Spend more time enjoying the season and let us handle the cleaning. Available for residential cleanings scheduled and completed November 1, 2026 – February 1, 2027.</p>
-            <Link to="/book" className="btn-primary">Get Your Holiday Quote →</Link>
-          </div>
-          <div className="holiday-details">
-            <div className="holiday-offers">
-              <div className="holiday-offer">
-                <strong>$25 off</strong>
-                <p>Your initial premier deep clean with a <b>monthly maintenance plan</b>, or a one-time clean of <b>$150 or more</b>.</p>
-              </div>
-              <div className="holiday-offer">
-                <strong>$50 off</strong>
-                <p>Your initial premier deep clean with a <b>weekly or bi-weekly maintenance plan</b>, or a standalone clean of <b>$300 or more</b>.</p>
-              </div>
-            </div>
-            <p className="holiday-terms">Residential bookings only. One-time cleaning minimums apply before discounts. Homes must be free of uncontained clutter before arrival.</p>
-          </div>
-        </div>
-      </section>
-
       {/* ── Services preview ── */}
       <section className="home-services-preview">
         <div className="section-inner">
@@ -81,7 +57,7 @@ export default function Home() {
           </div>
 
           <Link to="/services" className="btn-primary" style={{ display: 'inline-block', marginTop: '2.5rem' }}>
-            See All Services &amp; Rates →
+            See All Services →
           </Link>
           <p><Link to="/services#maintenance-guide">Read the Recurring Maintenance Cleaning Service Guide →</Link></p>
         </div>
@@ -92,7 +68,7 @@ export default function Home() {
         <div className="home-cta-inner">
           <span className="section-label" style={{ color: 'rgba(255,255,255,0.75)' }}>Ready to get started?</span>
           <h2 className="home-cta-title">Book your professional cleaning today</h2>
-          <p className="home-cta-sub">Affordable rates · Premium products · Columbus, Franklin County, Delaware &amp; Delaware County, Union County &amp; Marion County</p>
+          <p className="home-cta-sub">Premium products · Columbus, Franklin County, Delaware &amp; Delaware County, Union County &amp; Marion County</p>
           <Link to="/book" className="btn-primary home-cta-btn">
             Book Now <img src={sprayImg} alt="" className="btn-leaf-img" />
           </Link>
