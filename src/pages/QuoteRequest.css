@@ -1,14 +1,3 @@
-.section-label {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.85rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--green);
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
 .book-inner {
   max-width: 1000px;
   margin: 0 auto;
@@ -18,7 +7,8 @@
 /* ── Page header ──────────────────────────────────── */
 .book-header {
   background: var(--navy);
-  padding: 4.5rem 3rem 5rem;
+  padding: 3.5rem 0;
+  text-align: center;
 }
 
 .book-header-title {
@@ -35,14 +25,14 @@
   color: rgba(255,255,255,0.75);
   font-size: clamp(1rem, 1.8vw, 1.15rem);
   margin-top: 0.8rem;
-  max-width: 520px;
+  max-width: 38rem;
   margin-left: auto;
   margin-right: auto;
 }
 
 /* ── Shared section styles ────────────────────────── */
 .book-section {
-  padding: 5.5rem 0;
+  padding: 2.5rem 0;
 }
 
 .book-section-title {
@@ -61,65 +51,6 @@
   margin-bottom: 2.5rem;
 }
 
-/* ── Calendar ─────────────────────────────────────── */
-.book-cal-section {
-  background: #f1f6f1;
-  position: relative;
-  overflow: hidden;
-}
-
-.cal-section-cover {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 80px;
-  background: var(--white);
-  z-index: 999;
-  pointer-events: none;
-}
-
-.cal-embed-outer {
-  position: relative;
-  margin-top: 2rem;
-  max-width: 930px;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 16px;
-  background: var(--white);
-  border: 2px solid var(--border);
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(27,58,99,0.08);
-}
-
-.cal-embed {
-  width: 100%;
-  height: 500px;
-  min-height: 0;
-  border-radius: 16px;
-  overflow: auto;
-}
-
-.cal-cover {
-  position: absolute;
-  bottom: -60px;
-  left: 0;
-  right: 0;
-  height: 70px;
-  background: var(--white);
-  z-index: 50;
-  pointer-events: none;
-}
-
-.cal-branding-block {
-  width: 100%;
-  height: 60px;
-  background: var(--white);
-  margin-top: -2px;
-  position: relative;
-  z-index: 60;
-}
-
 /* ── Section 1: Contact ───────────────────────────── */
 .book-contact-section {
   scroll-margin-top: 72px;
@@ -128,20 +59,19 @@
 
 .contact-cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.45fr);
   gap: 1.2rem;
-  margin-top: 2.5rem;
   align-items: stretch;
 }
 
 .contact-card {
   display: flex;
   align-items: center;
-  gap: 1.2rem;
+  gap: 0.75rem;
   background: var(--white);
   border: 2px solid var(--border);
   border-radius: 16px;
-  padding: 1.8rem 2rem;
+  padding: 1.25rem 1rem;
   text-decoration: none;
   transition: all 0.25s;
   height: 100%;
@@ -192,16 +122,28 @@
 
 .contact-card-value {
   font-family: 'Poppins', sans-serif;
-  font-size: 1.05rem;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
   color: var(--white);
   font-weight: 700;
 }
 
-.contact-card-value.nowrap {
+.contact-card:not(.contact-card-primary) .contact-card-value { color: var(--navy); }
+
+.contact-card-email .contact-card-text {
+  container-type: inline-size;
+}
+
+.contact-card-email .contact-card-value {
+  font-size: min(0.95rem, 5.6cqi);
   white-space: nowrap;
 }
 
-.contact-card:not(.contact-card-primary) .contact-card-value { color: var(--navy); font-size: 1.05rem; }
+@media (max-width: 420px) {
+  .contact-card-email .contact-card-arrow {
+    display: none;
+  }
+}
 
 .contact-card-arrow {
   font-size: 1.4rem;
@@ -274,53 +216,6 @@
   margin-top: 0.2rem;
 }
 
-/* ── Section 2: How it works ──────────────────────── */
-.book-how-section {
-  background: var(--navy);
-}
-
-.steps {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.2rem;
-  margin-top: 0;
-  align-items: stretch;
-}
-
-.steps .sr-hidden,
-.steps .sr-visible {
-  height: 100%;
-}
-
-.step {
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(255,255,255,0.18);
-  border-radius: 16px;
-  padding: 1.5rem 1.2rem;
-  text-align: center;
-  height: 100%;
-  box-sizing: border-box;
-}
-
-.step-num {
-  width: 42px; height: 42px;
-  background: var(--green);
-  color: var(--white);
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-family: 'Poppins', sans-serif;
-  font-size: 1.15rem;
-  font-weight: 700;
-  margin: 0 auto 0.9rem;
-}
-
-.step-text {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.92rem;
-  color: rgba(255,255,255,0.9);
-  line-height: 1.55;
-}
-
 /* ── Section 3: FAQ ───────────────────────────────── */
 .book-faq-section {
   background: var(--white);
@@ -330,7 +225,7 @@
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
-  margin-top: 0;
+  margin-top: 1rem;
 }
 
 .faq-item {
@@ -343,28 +238,16 @@
 }
 
 .faq-item:hover,
-.faq-item.open {
+.faq-item[open] {
   border-color: var(--green);
   box-shadow: 0 4px 16px rgba(61,107,64,0.1);
 }
 
 .faq-question {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
   font-family: 'Poppins', sans-serif;
   font-size: 1.02rem;
   color: var(--navy);
   font-weight: 700;
-}
-
-.faq-chevron {
-  font-size: 1.4rem;
-  color: var(--green);
-  font-weight: 400;
-  flex-shrink: 0;
-  line-height: 1;
 }
 
 .faq-answer {
@@ -384,7 +267,6 @@
   .book-inner { padding: 0 1.5rem; }
   .contact-cards { grid-template-columns: 1fr; }
   .hours-cards { grid-template-columns: 1fr; }
-  .steps { grid-template-columns: 1fr 1fr; gap: 1rem; }
 }
 
 @media (max-width: 600px) {
@@ -396,15 +278,80 @@
   .contact-card { padding: 1.1rem 1rem; gap: 0.8rem; flex-wrap: nowrap; }
   .contact-card-ico { width: 40px; height: 40px; flex-shrink: 0; }
   .contact-card-label { font-size: 0.7rem; }
-  .contact-card-value { font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .contact-card-value { font-size: 0.88rem;  }
   .contact-card-arrow { font-size: 1rem; }
   .hours-cards { grid-template-columns: 1fr; gap: 0.8rem; }
   .hours-card { padding: 1.1rem 1rem; gap: 0.8rem; }
   .hours-card-ico { width: 40px; height: 40px; flex-shrink: 0; }
-  .steps { grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-  .step { padding: 1.2rem 1rem; }
   .faq-question { font-size: 0.92rem; }
   .faq-item { padding: 1.2rem; }
 }
 
 .faq-answer { white-space: pre-line; }
+
+.quote-form {
+  background: var(--offwhite);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: clamp(1rem, 4vw, 2.25rem);
+  margin-bottom: 2rem;
+  color: var(--navy);
+}
+
+.quote-form fieldset {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.4rem;
+  min-width: 0;
+  border: 0;
+  margin-bottom: 1.75rem;
+}
+
+.quote-form legend {
+  font: 700 1.25rem 'Poppins', sans-serif;
+  margin-bottom: 1rem;
+}
+
+.quote-form label {
+  min-width: 0;
+  font-weight: 700;
+}
+
+.quote-form label :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  margin-top: .35rem;
+  padding: .75rem;
+  border: 1px solid #85978e;
+  border-radius: 8px;
+  background: white;
+  color: var(--text);
+  font: 400 1rem 'Nunito', sans-serif;
+  resize: vertical;
+}
+
+.quote-form :focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 2px;
+}
+
+.quote-notes { grid-column: 1 / -1; }
+
+.quote-form button {
+  background: var(--green);
+  color: white;
+  border: 0;
+  border-radius: 30px;
+  padding: .9rem 1.6rem;
+  font: 600 1rem 'Poppins', sans-serif;
+  cursor: pointer;
+}
+
+.quote-form button:hover { background: var(--green-dark); }
+.quote-form button:disabled { cursor: wait; }
+.quote-form [role="status"]:not(:empty) { margin-top: 1rem; font-weight: 700; }
+
+@media (max-width: 680px) {
+  .quote-form fieldset { grid-template-columns: minmax(0, 1fr); }
+  .quote-form button { width: 100%; }
+}

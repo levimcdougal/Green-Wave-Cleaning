@@ -23,7 +23,7 @@ export default function Nav() {
         <ul className="nav-links desktop-links">
           <li><NavLink to="/" className={({ isActive }) => isActive ? 'active' : ''} end>Home</NavLink></li>
           <li><NavLink to="/services" className={({ isActive }) => isActive ? 'active' : ''}>Services</NavLink></li>
-          <li><NavLink to="/book" className="nav-cta">Book Now</NavLink></li>
+          <li><NavLink to="/request-a-quote" className="nav-cta">Request a Quote</NavLink></li>
         </ul>
 
         {/* Hamburger button */}
@@ -37,7 +37,7 @@ export default function Nav() {
         <ul>
           <li><NavLink to="/" end onClick={() => setOpen(false)}>Home</NavLink></li>
           <li><NavLink to="/services" onClick={() => setOpen(false)}>Services</NavLink></li>
-          <li><NavLink to="/book" className="mobile-cta" onClick={() => setOpen(false)}>Book Now</NavLink></li>
+          <li><NavLink to="/request-a-quote" className="mobile-cta" onClick={() => setOpen(false)}>Request a Quote</NavLink></li>
         </ul>
       </div>
     </>

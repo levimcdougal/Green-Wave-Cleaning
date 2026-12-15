@@ -1,10 +1,10 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
 import Nav     from './components/Nav'
 import Footer  from './components/Footer'
 import Home    from './pages/Home'
 import Services from './pages/Services'
-import BookNow from './pages/BookNow'
+import QuoteRequest from './pages/QuoteRequest'
 import Terms   from './pages/Terms'
 
 function ScrollToTop() {
@@ -27,7 +27,8 @@ export default function App() {
       <Routes>
         <Route path="/"        element={<Home />} />
         <Route path="/services" element={<Services />} />
-        <Route path="/book"    element={<BookNow />} />
+        <Route path="/request-a-quote" element={<QuoteRequest />} />
+        <Route path="/book" element={<Navigate to="/request-a-quote" replace />} />
         <Route path="/terms"   element={<Terms />} />
       </Routes>
       <Footer />

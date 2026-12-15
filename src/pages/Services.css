@@ -1,50 +1,3 @@
-.section-inner { max-width: 1200px; margin: 0 auto; }
-
-.section-label {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.85rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--green);
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
-.section-title {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 700;
-  color: var(--navy);
-  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-  line-height: 1.25;
-}
-
-.section-sub {
-  color: var(--text-mid);
-  font-size: 1rem;
-  margin-top: 0.5rem;
-  font-family: 'Nunito', sans-serif;
-}
-
-.btn-primary {
-  display: inline-block;
-  background: var(--green);
-  color: var(--white);
-  padding: 0.85rem 2.2rem;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.97rem;
-  font-family: 'Nunito', sans-serif;
-  box-shadow: 0 4px 18px rgba(61,107,64,0.22);
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(61,107,64,0.32);
-}
-
 /* ── Page header ──────────────────────────────────── */
 .svc-header {
   background: var(--navy);
@@ -135,562 +88,36 @@
   line-height: 1.65;
 }
 
-/* ── Pricing ──────────────────────────────────────── */
-.svc-pricing {
+.svc-details {
+  max-width: 46rem;
   background: var(--offwhite);
-  padding: 6rem 3rem;
-}
-
-.price-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.8rem;
-  margin-top: 3rem;
-  align-items: stretch;
-}
-
-.price-grid-4 {
-  grid-template-columns: repeat(2, 1fr);
-}
-
-.price-card {
-  background: var(--white);
-  border: 2px solid var(--border);
-  border-radius: 16px;
-  padding: 2.5rem 1.8rem;
-  text-align: center;
-  position: relative;
-  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
-  font-family: 'Nunito', sans-serif;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  box-sizing: border-box;
-}
-
-.price-card:hover {
-  border-color: var(--green);
-  transform: translateY(-4px);
-  box-shadow: 0 18px 40px rgba(27,58,99,0.1);
-}
-
-.price-card.featured {
-  background: var(--navy);
-  border-color: var(--navy);
-}
-
-.price-card.featured:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 22px 45px rgba(27,58,99,0.3);
-}
-
-.price-badge {
-  position: absolute;
-  top: -13px; left: 50%;
-  transform: translateX(-50%);
-  background: var(--green);
-  color: var(--white);
-  font-size: 0.7rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding: 0.28rem 1.1rem;
-  border-radius: 50px;
-  white-space: nowrap;
-}
-
-.price-ico { font-size: 2.8rem; display: block; margin-bottom: 0.9rem; }
-
-.price-img { width: 56px; height: 56px; object-fit: contain; margin: 0 auto 0.9rem; display: block; transform: scale(2.0); transform-origin: center center; }
-
-.price-name {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 700;
-  font-size: 1.3rem;
-  color: var(--navy);
-  margin-bottom: 0.3rem;
-}
-
-.price-card.featured .price-name { color: var(--white); }
-
-.price-sub {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.8rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--green);
-  margin-bottom: 0.7rem;
-}
-
-.price-card.featured .price-sub { color: rgba(255,255,255,0.7); }
-
-.price-note {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.88rem;
-  color: var(--text-mid);
-  background: var(--white);
-  border: 1.5px solid var(--border);
+  border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 1rem 1.4rem;
-  margin-top: 1.6rem;
-  line-height: 1.6;
-}
-
-.price-feats {
-  list-style: none;
-  text-align: left;
-  margin-bottom: 1.8rem;
-  padding: 0;
-  flex: 1;
-}
-
-.price-feats li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
-  padding: 0.38rem 0;
-  color: var(--text);
-  font-size: 0.88rem;
-}
-
-.price-card.featured .price-feats li { color: rgba(255,255,255,0.85); }
-
-.price-feats li::before {
-  content: '✓';
-  color: var(--green);
-  font-weight: 800;
-  flex-shrink: 0;
-  margin-top: 1px;
-}
-
-.price-card.featured .price-feats li::before { color: #8FBF94; }
-
-.btn-price {
-  display: block;
-  padding: 0.85rem 1rem;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.92rem;
-  font-family: 'Nunito', sans-serif;
-  text-align: center;
-  transition: all 0.22s;
-  background: var(--offwhite);
-  color: var(--navy);
-  border: 2px solid var(--border);
-}
-
-.btn-price:hover {
-  background: var(--green);
-  color: var(--white);
-  border-color: var(--green);
-}
-
-.price-card.featured .btn-price {
-  background: var(--white);
-  color: var(--navy);
-  border-color: transparent;
-}
-
-.price-card.featured .btn-price:hover { background: var(--green-soft); }
-
-/* ── Pricing categories ───────────────────────────── */
-.price-category {
-  margin-top: 3.5rem;
-}
-
-.price-cat-label {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 700;
-  font-size: 1.3rem;
-  color: var(--navy);
-  margin-bottom: 1.2rem;
-  padding-bottom: 0.6rem;
-  border-bottom: 2px solid var(--border);
-}
-
-.price-grid-2 {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.8rem;
-  align-items: stretch;
-}
-
-.price-grid-3 {
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.price-grid .sr-hidden,
-.price-grid .sr-visible {
-  height: 100%;
-}
-
-/* ── Real Estate Partner Program ──────────────────── */
-.svc-realtor {
-  background: var(--white);
-  padding: 6rem 3rem;
-}
-
-.realtor-layout {
-  display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 2rem;
-  align-items: stretch;
-}
-
-.realtor-layout .sr-hidden,
-.realtor-layout .sr-visible {
-  height: 100%;
-}
-
-.realtor-copy,
-.realtor-panel {
-  height: 100%;
-  box-sizing: border-box;
-}
-
-.realtor-copy {
-  background: var(--green-soft);
-  border: 2px solid rgba(61,107,64,0.16);
-  border-radius: 16px;
-  padding: 2.3rem;
-}
-
-.realtor-offer {
-  background: var(--white);
-  border: 2px solid var(--border);
-  border-radius: 12px;
-  margin-top: 2rem;
-  padding: 1.3rem 1.5rem;
-  font-family: 'Nunito', sans-serif;
-}
-
-.realtor-offer span {
-  display: block;
-  color: var(--green-dark);
-  font-size: 0.78rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin-bottom: 0.35rem;
-}
-
-.realtor-offer strong {
-  display: block;
-  font-family: 'Poppins', sans-serif;
-  color: var(--navy);
-  font-size: 2.15rem;
-  line-height: 1;
-  text-transform: uppercase;
-}
-
-.realtor-offer p {
-  color: var(--text-mid);
-  font-size: 0.92rem;
-  margin-top: 0.45rem;
-}
-
-.realtor-panel {
-  background: var(--navy);
-  border-radius: 16px;
-  padding: 2rem;
-  color: var(--white);
-}
-
-.realtor-panel h3 {
-  font-family: 'Poppins', sans-serif;
-  font-size: 1.25rem;
-  margin-bottom: 1.2rem;
-}
-
-.realtor-table {
-  display: grid;
-  gap: 0.65rem;
-}
-
-.realtor-row {
-  display: grid;
-  grid-template-columns: minmax(120px, 0.8fr) 1fr;
-  gap: 1rem;
-  align-items: center;
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(255,255,255,0.15);
-  border-radius: 10px;
-  padding: 0.85rem 1rem;
-  font-family: 'Nunito', sans-serif;
-}
-
-.realtor-row span {
-  color: rgba(255,255,255,0.78);
-  font-weight: 800;
-}
-
-.realtor-row strong {
-  color: var(--white);
-  font-size: 0.95rem;
-}
-
-.realtor-note {
-  color: rgba(255,255,255,0.68);
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.82rem;
-  line-height: 1.65;
-  margin-top: 1.2rem;
-}
-
-.realtor-perks {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.8rem;
-  margin-top: 1.2rem;
-}
-
-.realtor-perk {
-  height: 100%;
-  min-height: 64px;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  background: var(--white);
-  border: 2px solid var(--border);
-  border-radius: 12px;
-  padding: 0.9rem 1rem;
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 800;
-  color: var(--navy);
-  box-sizing: border-box;
-}
-
-.realtor-perk svg {
-  flex-shrink: 0;
-  color: var(--green);
-}
-
-/* ── Full Service Menu ─────────────────────────────── */
-.svc-menu {
-  background: var(--white);
-  padding: 6rem 3rem;
-}
-
-.menu-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.8rem;
-  margin-top: 3rem;
-}
-
-.menu-item {
-  background: var(--white);
-  border: 2px solid var(--border);
-  border-radius: 14px;
-  padding: 1.4rem 1.8rem;
-  cursor: pointer;
-  transition: border-color 0.22s, box-shadow 0.22s;
-}
-
-.menu-item:hover,
-.menu-item.open {
-  border-color: var(--green);
-  box-shadow: 0 4px 16px rgba(61,107,64,0.1);
-}
-
-.menu-question {
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  text-align: left;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  font-family: 'Poppins', sans-serif;
-  font-weight: 700;
-  font-size: 1.05rem;
-  color: var(--navy);
-}
-
-.menu-chevron {
-  font-size: 1.4rem;
-  color: var(--green);
-  font-weight: 400;
-  flex-shrink: 0;
-  line-height: 1;
-}
-
-.menu-body {
-  margin-top: 1.2rem;
-  padding-top: 1.2rem;
-  border-top: 1px solid var(--border);
-}
-
-.menu-note {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.92rem;
-  color: var(--text-mid);
-  margin-bottom: 1.2rem;
-  line-height: 1.6;
-}
-
-.menu-groups {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.6rem;
-}
-
-.menu-group h4 {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 700;
-  font-size: 0.9rem;
-  color: var(--navy);
-  margin-bottom: 0.6rem;
-}
-
-.menu-group ul,
-.menu-flat,
-.menu-highlight ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.menu-group li,
-.menu-flat li,
-.menu-highlight li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.88rem;
-  color: var(--text);
-  padding: 0.3rem 0;
-}
-
-.menu-group li svg,
-.menu-flat li svg,
-.menu-highlight li svg {
-  flex-shrink: 0;
-  margin-top: 2px;
-}
-
-.menu-flat {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0 1.6rem;
-}
-
-.menu-highlight {
-  background: var(--green-soft);
-  border-radius: 10px;
-  padding: 1.1rem 1.3rem;
-  margin-top: 1.4rem;
-}
-
-.menu-highlight h4 {
-  font-family: 'Poppins', sans-serif;
-  font-weight: 700;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--green-dark);
-  margin-bottom: 0.5rem;
-}
-
-.menu-perfect {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.88rem;
-  color: var(--text-mid);
+  padding: 0.25rem 1rem;
   margin-top: 1rem;
 }
 
-.menu-perfect strong { color: var(--navy); }
-
-/* ── Add-Ons ──────────────────────────────────────── */
-.svc-addons {
-  background: var(--offwhite);
-  padding: 6rem 3rem;
+.svc-details details {
+  padding: 0.55rem 0;
 }
 
-.addon-category {
-  margin-top: 3rem;
+.svc-details details + details {
+  border-top: 1px solid var(--border);
 }
 
-.addons-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-  margin-top: 1.4rem;
-}
-
-.addon-card {
-  background: var(--white);
-  border: 2px solid var(--border);
-  border-radius: 12px;
-  padding: 1.1rem 1.4rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  transition: all 0.22s;
-  font-family: 'Nunito', sans-serif;
-}
-
-.addon-card:hover {
-  border-color: var(--green);
-  box-shadow: 0 4px 16px rgba(61,107,64,0.1);
-  transform: translateY(-2px);
-}
-
-.addon-name {
-  font-size: 0.92rem;
-  color: var(--text);
+.svc-details summary {
+  color: var(--navy);
+  cursor: pointer;
   font-weight: 700;
 }
 
-.addon-price {
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.95rem;
-  color: var(--green);
-  font-weight: 800;
-  white-space: nowrap;
+.svc-details p {
+  margin-top: 0.5rem;
 }
 
-/* ── Service Area ─────────────────────────────────── */
-.svc-area {
-  background: var(--navy);
-  padding: 5.5rem 3rem;
-}
-
-.area-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem 1.2rem;
-  margin-top: 2rem;
-}
-
-.area-chip {
-  background: rgba(255,255,255,0.1);
-  border: 1px solid rgba(255,255,255,0.25);
-  border-radius: 8px;
-  padding: 0.5rem 1.3rem;
-  font-family: 'Nunito', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--white);
-  transition: all 0.22s;
-}
-
-.area-chip:hover {
-  background: rgba(255,255,255,0.18);
-  transform: translateY(-2px);
-}
-
-/* ── Bottom CTA ───────────────────────────────────── */
 .svc-cta {
   background: var(--navy-dark);
+  text-align: center;
   padding: 5.5rem 3rem;
 }
 
@@ -715,73 +142,47 @@
   padding: 1rem 2.8rem;
 }
 
-.btn-leaf-img { width: 20px; height: 20px; object-fit: contain; display: inline-block; vertical-align: middle; margin-left: 0.3rem; transform: scale(1.8); transform-origin: center center; }
+.svc-header {
+  text-align: center;
+}
 
-/* ── Responsive ───────────────────────────────────── */
-.svc-grid-3 { grid-template-columns: repeat(3, 1fr); }
-.svc-grid-4 { grid-template-columns: repeat(4, 1fr); }
+.svc-section {
+  padding-block: 3rem;
+}
+
+.svc-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 2rem;
+}
+
+.svc-card-featured {
+  background: var(--green-soft);
+  border-color: var(--green);
+}
+
+.svc-heading {
+  margin-bottom: 0.5rem;
+}
+
+.svc-additional {
+  margin-top: 1.5rem;
+}
+
+.svc-additional h3 {
+  color: var(--navy);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+}
 
 @media (max-width: 900px) {
   .svc-header { padding: 3rem 1.5rem 3.5rem; }
-  .svc-section,
-  .svc-pricing,
-  .svc-realtor,
-  .svc-menu,
-  .svc-addons,
-  .svc-cta,
-  .svc-area { padding: 3.5rem 1.5rem; }
-  .svc-grid-3 { grid-template-columns: 1fr 1fr 1fr; gap: 1rem; }
-  .svc-grid-4 { grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .price-grid-3,
-  .price-grid-4 { grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .price-grid-2 { grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .realtor-layout { grid-template-columns: 1fr; }
-  .realtor-perks { grid-template-columns: repeat(2, 1fr); }
-  .addons-grid { grid-template-columns: 1fr 1fr; }
-  .price-card.featured { transform: none; }
-  .price-card.featured:hover { transform: translateY(-4px); }
+  .svc-section, .svc-cta { padding: 3rem 1.5rem; }
+  .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 }
 
 @media (max-width: 600px) {
   .svc-header { padding: 2.5rem 1.2rem 3rem; }
-  .svc-section,
-  .svc-pricing,
-  .svc-realtor,
-  .svc-menu,
-  .svc-addons,
-  .svc-cta,
-  .svc-area { padding: 3rem 1.2rem; }
-  .svc-grid-3 { grid-template-columns: 1fr; gap: 0.9rem; }
-  .svc-grid-4 { grid-template-columns: 1fr; gap: 0.9rem; }
-  .price-grid-3,
-  .price-grid-4 { grid-template-columns: 1fr; }
-  .price-grid-2 { grid-template-columns: 1fr; }
-  .realtor-copy,
-  .realtor-panel { padding: 1.5rem; }
-  .realtor-row { grid-template-columns: 1fr; gap: 0.25rem; }
-  .realtor-perks { grid-template-columns: 1fr; }
-  .addons-grid { grid-template-columns: 1fr 1fr; gap: 0.7rem; }
-  .addon-card { padding: 0.9rem 1rem; }
-  .price-card { padding: 2rem 1.4rem; }
-  .area-chips { gap: 0.5rem; }
-  .area-chip { font-size: 0.82rem; padding: 0.38rem 0.9rem; }
-  .svc-cta-title { font-size: 1.6rem; }
-  .menu-groups,
-  .menu-flat { grid-template-columns: 1fr; gap: 0; }
-  .menu-question { font-size: 0.95rem; }
-  .menu-item { padding: 1.2rem; }
+  .svc-section, .svc-cta { padding: 2.5rem 1.2rem; }
+  .svc-grid { grid-template-columns: 1fr; gap: 0.9rem; }
+  .svc-card { padding: 1.25rem; }
 }
-
-.pet-policy-grid .addon-card { flex-direction: column; align-items: flex-start; }
-.pet-policy-grid .addon-price { white-space: normal; }
-@media (max-width: 600px) {
-  .pet-policy-grid { grid-template-columns: 1fr; }
-}
-
-.commercial-focus { border-bottom: 4px solid var(--green); }
-.condition-policy { margin-top: 2.5rem; padding: 1.5rem; background: var(--green-soft); border-left: 4px solid var(--green); border-radius: 12px; }
-.condition-policy .menu-note { margin-bottom: 0; }
-.commercial-cta { margin-top: 2rem; }
-.svc-card-featured { background: var(--green-soft); border-color: var(--green); }
-
-#maintenance-guide { scroll-margin-top: 88px; }
